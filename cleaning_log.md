@@ -1,0 +1,142 @@
+# Cleaning Log — Task 2: Loom Fault Classifier
+
+- Total rows in CSV: 224
+- Usable labeled recordings: 201
+- Uninspected (Rule 4) recordings: 6
+- Orphan WAV files ignored (Rule 1): 1
+
+## Log Details
+- `wav/lv_0225.wav` — **Rule 1**: WAV file has no row in log sheet (ignored).
+- `LV-0001` — **Label normalized**: `ok - normal` -> `normal` (kept).
+- `LV-0002` — **Label normalized**: `ok - normal` -> `normal` (kept).
+- `LV-0003` — **Label normalized**: `Normal` -> `normal` (kept).
+- `LV-0005` — **Label normalized**: `Normal` -> `normal` (kept).
+- `LV-0006` (`wav/lv_0006.wav`) — **Rule 4**: Missing condition label (moved to uninspected list).
+- `LV-0007` — **Label normalized**: `Misalignment` -> `misalignment` (kept).
+- `LV-0008` (`wav/lv_0008.wav`) — **Rule 4**: Missing condition label (moved to uninspected list).
+- `LV-0009` (`wav/lv_0009.wav`) — **Rule 5**: Sensor disconnected, std=0.00034 g < 0.01 g (dropped).
+- `LV-0010` — **Label normalized**: `ok - normal` -> `normal` (kept).
+- `LV-0011` — **Label normalized**: `ok - normal` -> `normal` (kept).
+- `LV-0012` — **Label normalized**: `mis-alignment` -> `misalignment` (kept).
+- `LV-0015` — **Label normalized**: `ok - normal` -> `normal` (kept).
+- `LV-0017` — **Label normalized**: `Normal` -> `normal` (kept).
+- `LV-0019` — **Label normalized**: `Normal` -> `normal` (kept).
+- `LV-0020` — **Label normalized**: `Belt Slip` -> `belt_slip` (kept).
+- `LV-0021` — **Label normalized**: `Normal` -> `normal` (kept).
+- `LV-0022` — **Label normalized**: `Normal` -> `normal` (kept).
+- `LV-0023` — **Label normalized**: `Misalignment` -> `misalignment` (kept).
+- `LV-0024` — **Label normalized**: `Normal` -> `normal` (kept).
+- `LV-0026` — **Label normalized**: `misaligned` -> `misalignment` (kept).
+- `LV-0029` — **Label normalized**: `mis-alignment` -> `misalignment` (kept).
+- `LV-0033` — **Label normalized**: `NORMAL ` -> `normal` (kept).
+- `LV-0037` — **Label normalized**: `misaligned` -> `misalignment` (kept).
+- `LV-0041` — **Label normalized**: `ok - normal` -> `normal` (kept).
+- `LV-0046` (`wav/lv_0046.wav`) — **Rule 6**: Sensor saturated, 3+ consecutive samples at 16-bit limit (dropped).
+- `LV-0050` — **Label normalized**: `misaligned` -> `misalignment` (kept).
+- `LV-0051` — **Label normalized**: `NORMAL ` -> `normal` (kept).
+- `LV-0052` (`wav/lv_0052.wav`) — **Rule 4**: Missing condition label (moved to uninspected list).
+- `LV-0054` — **Label normalized**: `Normal` -> `normal` (kept).
+- `LV-0055` — **Label normalized**: `misaligned` -> `misalignment` (kept).
+- `LV-0056` — **Label normalized**: `Normal` -> `normal` (kept).
+- `LV-0057` — **Label normalized**: `NORMAL ` -> `normal` (kept).
+- `LV-0058` (`wav/lv_0058.wav`) — **Rule 4**: Missing condition label (moved to uninspected list).
+- `LV-0060` — **Label normalized**: `Normal` -> `normal` (kept).
+- `LV-0062` — **Label normalized**: `Normal` -> `normal` (kept).
+- `LV-0064` — **Label normalized**: `misaligned` -> `misalignment` (kept).
+- `LV-0065` — **Label normalized**: `Normal` -> `normal` (kept).
+- `LV-0066` — **Label normalized**: `belt slipping` -> `belt_slip` (kept).
+- `LV-0067` — **Label normalized**: `mis-alignment` -> `misalignment` (kept).
+- `LV-0070` — **Label normalized**: `ok - normal` -> `normal` (kept).
+- `LV-0071` — **Label normalized**: `NORMAL ` -> `normal` (kept).
+- `LV-0072` — **Label normalized**: `Normal` -> `normal` (kept).
+- `LV-0076` (`wav/lv_0076.wav`) — **Rule 6**: Sensor saturated, 3+ consecutive samples at 16-bit limit (dropped).
+- `LV-0079` — **Label normalized**: `Misalignment` -> `misalignment` (kept).
+- `LV-0080` — **Label normalized**: `NORMAL ` -> `normal` (kept).
+- `LV-0081` — **Label normalized**: `NORMAL ` -> `normal` (kept).
+- `LV-0082` — **Label normalized**: `NORMAL ` -> `normal` (kept).
+- `LV-0083` — **Label normalized**: `bearing-wear` -> `bearing_wear` (kept).
+- `LV-0085` — **Label normalized**: `misaligned` -> `misalignment` (kept).
+- `LV-0087` — **Label normalized**: `belt slip` -> `belt_slip` (kept).
+- `LV-0089` — **Label normalized**: `misaligned` -> `misalignment` (kept).
+- `LV-0090` — **Label normalized**: `mis-alignment` -> `misalignment` (kept).
+- `LV-0093` — **Label normalized**: `Normal` -> `normal` (kept).
+- `LV-0094` — **Label normalized**: `Normal` -> `normal` (kept).
+- `LV-0096` — **Label normalized**: `belt slip` -> `belt_slip` (kept).
+- `LV-0097` — **Label normalized**: `mis-alignment` -> `misalignment` (kept).
+- `LV-0099` — **Label normalized**: `ok - normal` -> `normal` (kept).
+- `LV-0101` — **Label normalized**: `Normal` -> `normal` (kept).
+- `LV-0102` — **Label normalized**: `NORMAL ` -> `normal` (kept).
+- `LV-0104` (`wav/lv_0104.wav`) — **Rule 4**: Missing condition label (moved to uninspected list).
+- `LV-0105` — **Label normalized**: `Normal` -> `normal` (kept).
+- `LV-0106` — **Label normalized**: `Bearing Wear` -> `bearing_wear` (kept).
+- `LV-0107` — **Label normalized**: `misaligned` -> `misalignment` (kept).
+- `LV-0108` — **Label normalized**: `mis-alignment` -> `misalignment` (kept).
+- `LV-0109` — **Label normalized**: `belt slip` -> `belt_slip` (kept).
+- `LV-0110` — **Label normalized**: `ok - normal` -> `normal` (kept).
+- `LV-0111` — **Label normalized**: `belt slipping` -> `belt_slip` (kept).
+- `LV-0112` — **Label normalized**: `Bearing Wear` -> `bearing_wear` (kept).
+- `LV-0114` — **Label normalized**: `Bearing Wear` -> `bearing_wear` (kept).
+- `LV-0120` — **Label normalized**: `NORMAL ` -> `normal` (kept).
+- `LV-0121` (`wav/lv_0121.wav`) — **Rule 6**: Sensor saturated, 3+ consecutive samples at 16-bit limit (dropped).
+- `LV-0122` — **Label normalized**: `bearing-wear` -> `bearing_wear` (kept).
+- `LV-0126` — **Label normalized**: `mis-alignment` -> `misalignment` (kept).
+- `LV-0128` — **Label normalized**: `bearing-wear` -> `bearing_wear` (kept).
+- `LV-0129` — **Label normalized**: `belt slipping` -> `belt_slip` (kept).
+- `LV-0131` — **Label normalized**: `Normal` -> `normal` (kept).
+- `LV-0132` — **Label normalized**: `Bearing Wear` -> `bearing_wear` (kept).
+- `LV-0134` — **Label normalized**: `belt slipping` -> `belt_slip` (kept).
+- `LV-0135` — **Label normalized**: `Belt Slip` -> `belt_slip` (kept).
+- `LV-0136` (`wav/lv_0136.wav`) — **Rule 6**: Sensor saturated, 3+ consecutive samples at 16-bit limit (dropped).
+- `LV-0137` — **Label normalized**: `NORMAL ` -> `normal` (kept).
+- `LV-0138` — **Label normalized**: `mis-alignment` -> `misalignment` (kept).
+- `LV-0139` — **Label normalized**: `BRG WEAR` -> `bearing_wear` (kept).
+- `LV-0141` (`wav/lv_0141.wav`) — **Rule 5**: Sensor disconnected, std=0.00035 g < 0.01 g (dropped).
+- `LV-0142` — **Label normalized**: `ok - normal` -> `normal` (kept).
+- `LV-0144` — **Label normalized**: `mis-alignment` -> `misalignment` (kept).
+- `LV-0145` — **Label normalized**: `bearing-wear` -> `bearing_wear` (kept).
+- `LV-0147` — **Label normalized**: `bearing wear` -> `bearing_wear` (kept).
+- `LV-0150` — **Label normalized**: `Normal` -> `normal` (kept).
+- `LV-0152` — **Label normalized**: `NORMAL ` -> `normal` (kept).
+- `LV-0155` — **Label normalized**: `Normal` -> `normal` (kept).
+- `LV-0156` — **Label normalized**: `Belt Slip` -> `belt_slip` (kept).
+- `LV-0158` — **Label normalized**: `ok - normal` -> `normal` (kept).
+- `LV-0159` — **Label normalized**: `NORMAL ` -> `normal` (kept).
+- `LV-0161` — **Label normalized**: `NORMAL ` -> `normal` (kept).
+- `LV-0163` — **Label normalized**: `BRG WEAR` -> `bearing_wear` (kept).
+- `LV-0166` (`wav/lv_0166.wav`) — **Rule 5**: Sensor disconnected, std=0.00035 g < 0.01 g (dropped).
+- `LV-0168` — **Label normalized**: `bearing-wear` -> `bearing_wear` (kept).
+- `LV-0169` — **Label normalized**: `ok - normal` -> `normal` (kept).
+- `LV-0172` — **Label normalized**: `Normal` -> `normal` (kept).
+- `LV-0174` — **Label normalized**: `ok - normal` -> `normal` (kept).
+- `LV-0175` — **Label normalized**: `BRG WEAR` -> `bearing_wear` (kept).
+- `LV-0176` (`wav/lv_0176.wav`) — **Rule 6**: Sensor saturated, 3+ consecutive samples at 16-bit limit (dropped).
+- `LV-0177` — **Label normalized**: `belt slipping` -> `belt_slip` (kept).
+- `LV-0178` — **Label normalized**: `NORMAL ` -> `normal` (kept).
+- `LV-0179` — **Label normalized**: `BRG WEAR` -> `bearing_wear` (kept).
+- `LV-0180` (`wav/lv_0180.wav`) — **Rule 4**: Missing condition label (moved to uninspected list).
+- `LV-0183` — **Label normalized**: `NORMAL ` -> `normal` (kept).
+- `LV-0184` (`wav/lv_0184.wav`) — **Rule 5**: Sensor disconnected, std=0.00035 g < 0.01 g (dropped).
+- `LV-0186` — **Label normalized**: `Normal` -> `normal` (kept).
+- `LV-0189` — **Label normalized**: `ok - normal` -> `normal` (kept).
+- `LV-0190` — **Label normalized**: `belt slipping` -> `belt_slip` (kept).
+- `LV-0191` — **Label normalized**: `ok - normal` -> `normal` (kept).
+- `LV-0193` — **Label normalized**: `bearing wear` -> `bearing_wear` (kept).
+- `LV-0196` — **Label normalized**: `belt slipping` -> `belt_slip` (kept).
+- `LV-0200` — **Label normalized**: `ok - normal` -> `normal` (kept).
+- `LV-0202` — **Label normalized**: `ok - normal` -> `normal` (kept).
+- `LV-0203` — **Label normalized**: `BRG WEAR` -> `bearing_wear` (kept).
+- `LV-0204` — **Label normalized**: `Bearing Wear` -> `bearing_wear` (kept).
+- `LV-0205` — **Label normalized**: `ok - normal` -> `normal` (kept).
+- `LV-0207` — **Label normalized**: `belt slip` -> `belt_slip` (kept).
+- `LV-0208` — **Label normalized**: `ok - normal` -> `normal` (kept).
+- `LV-0214` — **Label normalized**: `Normal` -> `normal` (kept).
+- `LV-0215` — **Label normalized**: `Bearing Wear` -> `bearing_wear` (kept).
+- `LV-0216` — **Label normalized**: `Bearing Wear` -> `bearing_wear` (kept).
+- `LV-0217` (`wav/lv_0217.wav`) — **Rule 3**: Exact duplicate of `LV-0156` (dropped).
+- `LV-0218` (`wav/lv_0218.wav`) — **Rule 3**: Exact duplicate of `LV-0163` (dropped).
+- `LV-0219` (`wav/lv_0219.wav`) — **Rule 3**: Exact duplicate of `LV-0003` (dropped).
+- `LV-0220` (`wav/lv_0220.wav`) — **Rule 3**: Exact duplicate of `LV-0126` (dropped).
+- `LV-0221` (`wav/lv_0221.wav`) — **Rule 3**: Exact duplicate of `LV-0017` (dropped).
+- `LV-0222` (`wav/lv_0222.wav`) — **Rule 3**: Exact duplicate of `LV-0132` (dropped).
+- `LV-0223` (`wav/lv_0223.wav`) — **Rule 2**: WAV file does not exist (dropped).
+- `LV-0224` (`wav/lv_0224.wav`) — **Rule 2**: WAV file does not exist (dropped).
