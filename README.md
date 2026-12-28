@@ -4,7 +4,7 @@
 [![scikit-learn](https://img.shields.io/badge/scikit--learn-RandomForest-orange.svg)](https://scikit-learn.org/)
 [![Domain](https://img.shields.io/badge/Domain-Predictive%20Maintenance-green.svg)]()
 
-End-to-end machine learning pipeline for industrial power-loom fault detection from raw vibration audio (`.wav`), developed for **Tantuvi Textiles** (Torodo AI & ML Virtual Internship — Task 2). The system classifies loom health into four states: `normal`, `bearing_wear`, `belt_slip`, and `misalignment`.
+End-to-end machine learning pipeline for industrial power-loom fault detection from raw vibration audio (`.wav`). The system classifies loom health into four states: `normal`, `bearing_wear`, `belt_slip`, and `misalignment`.
 
 ---
 
